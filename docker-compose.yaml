@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  mlflow_db:
+    image: postgres:13
+    restart: always
+    environment:
+      POSTGRES_USER: mlflow_user
+      POSTGRES_PASSWORD: mlflow_password
+      POSTGRES_DB: mlflow_db
+    volumes:
+      - mlflow_db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  mlflow_minio:
+    image: minio/minio
+    restart: always
+    environment:
+      MINIO_ROOT_USER: minio_user
+      MINIO_ROOT_PASSWORD: minio_password
+    command: server /data
+    volumes:
+      - mlflow_minio_data:/data
+    ports:
+      - "9000:9000"
+      - "9001:9001" # MinIO Console
+
+  mlflow_server:
+    image: ghcr.io/mlflow/mlflow:latest
+    restart: always
+    environment:
+      MLFLOW_TRACKING_URI: postgresql://mlflow_user:mlflow_password@mlflow_db:5432/mlflow_db
+      MLFLOW_S3_ENDPOINT_URL: http://mlflow_minio:9000
+      AWS_ACCESS_KEY_ID: minio_user
+      AWS_SECRET_ACCESS_KEY: minio_password
+    depends_on:
+      - mlflow_db
+      - mlflow_minio
+    ports:
+      - "5000:5000"
+    command: mlflow server --host 0.0.0.0 --port 5000
+
+volumes:
+  mlflow_db_data:
+  mlflow_minio_data:

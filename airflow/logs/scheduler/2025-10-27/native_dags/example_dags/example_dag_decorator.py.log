@@ -1,0 +1,139 @@
+[2025-10-27T18:23:10.633+0000] {processor.py:154} INFO - Started process (PID=77) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:23:10.634+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:23:10.634+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.634+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:23:10.654+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.653+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:23:10.654+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.654+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:23:10.675+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:23:10.808+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.807+0000] {manager.py:507} INFO - Created Permission View: can delete on DAG:example_dag_decorator
+[2025-10-27T18:23:10.816+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.816+0000] {manager.py:507} INFO - Created Permission View: can read on DAG:example_dag_decorator
+[2025-10-27T18:23:10.822+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.822+0000] {manager.py:507} INFO - Created Permission View: can edit on DAG:example_dag_decorator
+[2025-10-27T18:23:10.823+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.823+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:23:10.835+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.835+0000] {dag.py:2606} INFO - Creating ORM DAG for example_dag_decorator
+[2025-10-27T18:23:10.845+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:10.845+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:23:10.862+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.232 seconds
+[2025-10-27T18:23:41.502+0000] {processor.py:154} INFO - Started process (PID=140) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:23:41.503+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:23:41.504+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:41.503+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:23:41.524+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:41.524+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:23:41.524+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:41.524+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:23:41.536+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:23:41.622+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:41.622+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:23:41.646+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:23:41.645+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:23:41.665+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.166 seconds
+[2025-10-27T18:24:11.961+0000] {processor.py:154} INFO - Started process (PID=195) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:24:11.962+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:24:11.962+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:11.962+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:24:11.976+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:11.976+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:24:11.976+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:11.976+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:24:11.986+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:24:12.053+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:12.053+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:24:12.075+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:12.074+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:24:12.096+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.137 seconds
+[2025-10-27T18:24:42.722+0000] {processor.py:154} INFO - Started process (PID=258) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:24:42.723+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:24:42.724+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:42.724+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:24:42.736+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:42.736+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:24:42.736+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:42.736+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:24:42.746+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:24:42.820+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:42.819+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:24:42.841+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:24:42.841+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:24:42.860+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.140 seconds
+[2025-10-27T18:25:13.789+0000] {processor.py:154} INFO - Started process (PID=321) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:25:13.790+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:25:13.790+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:13.790+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:25:13.811+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:13.811+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:25:13.811+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:13.811+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:25:13.827+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:25:13.934+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:13.934+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:25:13.969+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:13.969+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:25:13.999+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.214 seconds
+[2025-10-27T18:25:44.615+0000] {processor.py:154} INFO - Started process (PID=382) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:25:44.616+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:25:44.616+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:44.616+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:25:44.633+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:44.633+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:25:44.633+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:44.633+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:25:44.647+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:25:44.746+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:44.746+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:25:44.769+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:25:44.769+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:25:44.794+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.182 seconds
+[2025-10-27T18:26:15.412+0000] {processor.py:154} INFO - Started process (PID=438) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:26:15.412+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:26:15.413+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:15.413+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:26:15.426+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:15.426+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:26:15.426+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:15.426+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:26:15.437+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:26:15.511+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:15.511+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:26:15.534+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:15.534+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:26:15.552+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.143 seconds
+[2025-10-27T18:26:45.843+0000] {processor.py:154} INFO - Started process (PID=501) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:26:45.843+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:26:45.844+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:45.844+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:26:45.858+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:45.858+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:26:45.859+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:45.859+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:26:45.871+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:26:45.963+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:45.963+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:26:45.989+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:26:45.989+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:26:46.016+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.175 seconds
+[2025-10-27T18:27:12.841+0000] {processor.py:154} INFO - Started process (PID=78) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:27:12.846+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:27:12.848+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:12.847+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:27:12.996+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:12.989+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:27:12.997+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:12.997+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:27:13.036+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:27:13.102+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:13.102+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:27:13.161+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:13.160+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:27:13.198+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.370 seconds
+[2025-10-27T18:27:44.135+0000] {processor.py:154} INFO - Started process (PID=141) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:27:44.138+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:27:44.139+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:44.138+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:27:44.164+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:44.163+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:27:44.164+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:44.164+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:27:44.176+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:27:44.253+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:44.253+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:27:44.278+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:44.278+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:27:44.300+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.170 seconds
+[2025-10-27T18:28:14.509+0000] {processor.py:154} INFO - Started process (PID=206) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:28:14.510+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:28:14.510+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:14.510+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:28:14.523+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:14.523+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:28:14.524+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:14.524+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:28:14.535+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:28:14.617+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:14.617+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:28:14.651+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:14.651+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:28:14.673+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.166 seconds
+[2025-10-27T18:28:45.337+0000] {processor.py:154} INFO - Started process (PID=270) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:28:45.338+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:28:45.339+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:45.338+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:28:45.357+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:45.357+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:28:45.357+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:45.357+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:28:45.370+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:28:45.487+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:45.487+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:28:45.521+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:45.521+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:28:45.548+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.213 seconds
+[2025-10-27T18:29:06.677+0000] {processor.py:154} INFO - Started process (PID=79) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:29:06.680+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:29:06.682+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:06.681+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:29:06.770+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:06.770+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:29:06.770+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:06.770+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:29:06.805+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:29:06.849+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:06.848+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:29:06.904+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:06.904+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:29:06.943+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.285 seconds
+[2025-10-27T18:29:37.597+0000] {processor.py:154} INFO - Started process (PID=134) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:29:37.599+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:29:37.600+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:37.600+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:29:37.619+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:37.619+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:29:37.620+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:37.620+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:29:37.634+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:29:37.725+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:37.725+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:29:37.750+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:37.750+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:29:37.774+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.180 seconds
+[2025-10-27T18:30:07.949+0000] {processor.py:154} INFO - Started process (PID=211) to work on /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:30:07.950+0000] {processor.py:756} INFO - Processing file /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-27T18:30:07.951+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:30:07.950+0000] {dagbag.py:537} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:30:07.964+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:30:07.964+0000] {taskmixin.py:205} WARNING - Dependency <Task(_PythonDecoratedOperator): prepare_email>, send_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:30:07.964+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:30:07.964+0000] {taskmixin.py:205} WARNING - Dependency <Task(EmailOperator): send_email>, prepare_email already registered for DAG: example_dag_decorator
+[2025-10-27T18:30:07.976+0000] {processor.py:766} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-27T18:30:08.048+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:30:08.048+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:30:08.070+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:30:08.070+0000] {dag.py:3340} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-27T18:30:08.087+0000] {processor.py:176} INFO - Processing /home/airflow/.local/lib/python3.7/site-packages/airflow/example_dags/example_dag_decorator.py took 0.139 seconds

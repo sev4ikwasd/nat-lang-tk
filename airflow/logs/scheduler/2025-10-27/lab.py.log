@@ -1,0 +1,64 @@
+[2025-10-27T18:27:08.892+0000] {processor.py:154} INFO - Started process (PID=37) to work on /opt/airflow/dags/lab.py
+[2025-10-27T18:27:08.893+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/lab.py for tasks to queue
+[2025-10-27T18:27:08.894+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:08.894+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/lab.py
+[2025-10-27T18:27:08.949+0000] {processor.py:766} INFO - DAG(s) dict_keys(['lab1']) retrieved from /opt/airflow/dags/lab.py
+[2025-10-27T18:27:09.259+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:09.259+0000] {manager.py:507} INFO - Created Permission View: can edit on DAG:lab1
+[2025-10-27T18:27:09.272+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:09.272+0000] {manager.py:507} INFO - Created Permission View: can delete on DAG:lab1
+[2025-10-27T18:27:09.280+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:09.280+0000] {manager.py:507} INFO - Created Permission View: can read on DAG:lab1
+[2025-10-27T18:27:09.280+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:09.280+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:27:09.299+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:09.298+0000] {dag.py:2606} INFO - Creating ORM DAG for lab1
+[2025-10-27T18:27:09.317+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:09.317+0000] {dag.py:3340} INFO - Setting next_dagrun for lab1 to 2025-10-27T17:00:00+00:00, run_after=2025-10-27T18:00:00+00:00
+[2025-10-27T18:27:09.341+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/lab.py took 0.458 seconds
+[2025-10-27T18:27:39.680+0000] {processor.py:154} INFO - Started process (PID=109) to work on /opt/airflow/dags/lab.py
+[2025-10-27T18:27:39.682+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/lab.py for tasks to queue
+[2025-10-27T18:27:39.683+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:39.683+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/lab.py
+[2025-10-27T18:27:39.703+0000] {processor.py:766} INFO - DAG(s) dict_keys(['lab1']) retrieved from /opt/airflow/dags/lab.py
+[2025-10-27T18:27:39.741+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:39.740+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:27:39.771+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:27:39.771+0000] {dag.py:3340} INFO - Setting next_dagrun for lab1 to 2025-10-27T18:00:00+00:00, run_after=2025-10-27T19:00:00+00:00
+[2025-10-27T18:27:39.790+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/lab.py took 0.112 seconds
+[2025-10-27T18:28:10.621+0000] {processor.py:154} INFO - Started process (PID=174) to work on /opt/airflow/dags/lab.py
+[2025-10-27T18:28:10.623+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/lab.py for tasks to queue
+[2025-10-27T18:28:10.624+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:10.624+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/lab.py
+[2025-10-27T18:28:10.661+0000] {processor.py:766} INFO - DAG(s) dict_keys(['lab1']) retrieved from /opt/airflow/dags/lab.py
+[2025-10-27T18:28:10.739+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:10.739+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:28:10.776+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:10.775+0000] {dag.py:3340} INFO - Setting next_dagrun for lab1 to 2025-10-27T18:00:00+00:00, run_after=2025-10-27T19:00:00+00:00
+[2025-10-27T18:28:10.808+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/lab.py took 0.199 seconds
+[2025-10-27T18:28:40.850+0000] {processor.py:154} INFO - Started process (PID=229) to work on /opt/airflow/dags/lab.py
+[2025-10-27T18:28:40.851+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/lab.py for tasks to queue
+[2025-10-27T18:28:40.852+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:40.852+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/lab.py
+[2025-10-27T18:28:40.873+0000] {processor.py:766} INFO - DAG(s) dict_keys(['lab1']) retrieved from /opt/airflow/dags/lab.py
+[2025-10-27T18:28:40.925+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:40.925+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:28:40.966+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:40.965+0000] {dag.py:3340} INFO - Setting next_dagrun for lab1 to 2025-10-27T18:00:00+00:00, run_after=2025-10-27T19:00:00+00:00
+[2025-10-27T18:28:40.988+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/lab.py took 0.141 seconds
+[2025-10-27T18:28:45.987+0000] {processor.py:154} INFO - Started process (PID=275) to work on /opt/airflow/dags/lab.py
+[2025-10-27T18:28:45.988+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/lab.py for tasks to queue
+[2025-10-27T18:28:45.988+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:45.988+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/lab.py
+[2025-10-27T18:28:46.003+0000] {processor.py:766} INFO - DAG(s) dict_keys(['simple_bash_dag']) retrieved from /opt/airflow/dags/lab.py
+[2025-10-27T18:28:46.160+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:46.160+0000] {manager.py:507} INFO - Created Permission View: can edit on DAG:simple_bash_dag
+[2025-10-27T18:28:46.171+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:46.171+0000] {manager.py:507} INFO - Created Permission View: can delete on DAG:simple_bash_dag
+[2025-10-27T18:28:46.178+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:46.178+0000] {manager.py:507} INFO - Created Permission View: can read on DAG:simple_bash_dag
+[2025-10-27T18:28:46.178+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:46.178+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:28:46.191+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:46.191+0000] {dag.py:2606} INFO - Creating ORM DAG for simple_bash_dag
+[2025-10-27T18:28:46.206+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:28:46.206+0000] {dag.py:3340} INFO - Setting next_dagrun for simple_bash_dag to 2025-10-26T18:28:46.206136+00:00, run_after=2025-10-27T18:28:46.206136+00:00
+[2025-10-27T18:28:46.231+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/lab.py took 0.247 seconds
+[2025-10-27T18:29:01.994+0000] {processor.py:154} INFO - Started process (PID=37) to work on /opt/airflow/dags/lab.py
+[2025-10-27T18:29:01.996+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/lab.py for tasks to queue
+[2025-10-27T18:29:01.997+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:01.997+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/lab.py
+[2025-10-27T18:29:02.017+0000] {processor.py:766} INFO - DAG(s) dict_keys(['simple_bash_dag']) retrieved from /opt/airflow/dags/lab.py
+[2025-10-27T18:29:02.147+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:02.147+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:29:02.177+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:02.176+0000] {dag.py:3340} INFO - Setting next_dagrun for simple_bash_dag to 2025-10-26T18:29:02.176608+00:00, run_after=2025-10-27T18:29:02.176608+00:00
+[2025-10-27T18:29:02.207+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/lab.py took 0.217 seconds
+[2025-10-27T18:29:32.433+0000] {processor.py:154} INFO - Started process (PID=102) to work on /opt/airflow/dags/lab.py
+[2025-10-27T18:29:32.434+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/lab.py for tasks to queue
+[2025-10-27T18:29:32.435+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:32.435+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/lab.py
+[2025-10-27T18:29:32.457+0000] {processor.py:766} INFO - DAG(s) dict_keys(['simple_bash_dag']) retrieved from /opt/airflow/dags/lab.py
+[2025-10-27T18:29:32.500+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:32.500+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:29:32.532+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:29:32.532+0000] {dag.py:3340} INFO - Setting next_dagrun for simple_bash_dag to 2025-10-26T18:29:32.532362+00:00, run_after=2025-10-27T18:29:32.532362+00:00
+[2025-10-27T18:29:32.557+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/lab.py took 0.128 seconds
+[2025-10-27T18:30:03.069+0000] {processor.py:154} INFO - Started process (PID=179) to work on /opt/airflow/dags/lab.py
+[2025-10-27T18:30:03.070+0000] {processor.py:756} INFO - Processing file /opt/airflow/dags/lab.py for tasks to queue
+[2025-10-27T18:30:03.071+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:30:03.070+0000] {dagbag.py:537} INFO - Filling up the DagBag from /opt/airflow/dags/lab.py
+[2025-10-27T18:30:03.087+0000] {processor.py:766} INFO - DAG(s) dict_keys(['simple_bash_dag']) retrieved from /opt/airflow/dags/lab.py
+[2025-10-27T18:30:03.127+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:30:03.127+0000] {dag.py:2585} INFO - Sync 1 DAGs
+[2025-10-27T18:30:03.153+0000] {logging_mixin.py:120} INFO - [2025-10-27T18:30:03.152+0000] {dag.py:3340} INFO - Setting next_dagrun for simple_bash_dag to 2025-10-27T18:29:32.532362+00:00, run_after=2025-10-28T18:29:32.532362+00:00
+[2025-10-27T18:30:03.174+0000] {processor.py:176} INFO - Processing /opt/airflow/dags/lab.py took 0.108 seconds

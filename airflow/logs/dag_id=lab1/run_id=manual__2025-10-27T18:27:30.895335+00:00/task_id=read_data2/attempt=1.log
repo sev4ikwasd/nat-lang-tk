@@ -1,0 +1,38 @@
+[2025-10-27T18:27:32.142+0000] {taskinstance.py:1165} INFO - Dependencies all met for <TaskInstance: lab1.read_data2 manual__2025-10-27T18:27:30.895335+00:00 [queued]>
+[2025-10-27T18:27:32.158+0000] {taskinstance.py:1165} INFO - Dependencies all met for <TaskInstance: lab1.read_data2 manual__2025-10-27T18:27:30.895335+00:00 [queued]>
+[2025-10-27T18:27:32.158+0000] {taskinstance.py:1362} INFO - 
+--------------------------------------------------------------------------------
+[2025-10-27T18:27:32.158+0000] {taskinstance.py:1363} INFO - Starting attempt 1 of 1
+[2025-10-27T18:27:32.159+0000] {taskinstance.py:1364} INFO - 
+--------------------------------------------------------------------------------
+[2025-10-27T18:27:32.179+0000] {taskinstance.py:1383} INFO - Executing <Task(PythonOperator): read_data2> on 2025-10-27 18:27:30.895335+00:00
+[2025-10-27T18:27:32.188+0000] {standard_task_runner.py:55} INFO - Started process 79 to run task
+[2025-10-27T18:27:32.192+0000] {standard_task_runner.py:82} INFO - Running: ['***', 'tasks', 'run', 'lab1', 'read_data2', 'manual__2025-10-27T18:27:30.895335+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/lab.py', '--cfg-path', '/tmp/tmpg33q4y4m']
+[2025-10-27T18:27:32.193+0000] {standard_task_runner.py:83} INFO - Job 5: Subtask read_data2
+[2025-10-27T18:27:32.296+0000] {task_command.py:376} INFO - Running <TaskInstance: lab1.read_data2 manual__2025-10-27T18:27:30.895335+00:00 [running]> on host 379897adb109
+[2025-10-27T18:27:32.416+0000] {taskinstance.py:1592} INFO - Exporting the following env vars:
+AIRFLOW_CTX_DAG_OWNER=***
+AIRFLOW_CTX_DAG_ID=lab1
+AIRFLOW_CTX_TASK_ID=read_data2
+AIRFLOW_CTX_EXECUTION_DATE=2025-10-27T18:27:30.895335+00:00
+AIRFLOW_CTX_TRY_NUMBER=1
+AIRFLOW_CTX_DAG_RUN_ID=manual__2025-10-27T18:27:30.895335+00:00
+[2025-10-27T18:27:32.423+0000] {taskinstance.py:1851} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.7/site-packages/airflow/operators/python.py", line 175, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.7/site-packages/airflow/operators/python.py", line 193, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/lab.py", line 15, in read_data
+    cur.execute(select_query)
+psycopg2.errors.UndefinedTable: relation "lab1.table1" does not exist
+LINE 1: SELECT id, num FROM lab1.table1
+                            ^
+
+[2025-10-27T18:27:32.437+0000] {taskinstance.py:1406} INFO - Marking task as FAILED. dag_id=lab1, task_id=read_data2, execution_date=20251027T182730, start_date=20251027T182732, end_date=20251027T182732
+[2025-10-27T18:27:32.447+0000] {standard_task_runner.py:105} ERROR - Failed to execute job 5 for task read_data2 (relation "lab1.table1" does not exist
+LINE 1: SELECT id, num FROM lab1.table1
+                            ^
+; 79)
+[2025-10-27T18:27:32.484+0000] {local_task_job.py:164} INFO - Task exited with return code 1
+[2025-10-27T18:27:32.535+0000] {local_task_job.py:273} INFO - 0 downstream tasks scheduled from follow-on schedule check
